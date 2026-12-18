@@ -1,5 +1,9 @@
 # [jQuery](https://jquery.com/) — New Wave JavaScript
 
+> **Note:** This repository is a fork of [jquery](https://github.com/jquery/jquery.git) for specific modifications.
+> Please refer to the [jquery](https://github.com/jquery/jquery.git) for the latest version and upstream updates.
+
+
 Meetings are currently held on the [matrix.org platform](https://matrix.to/#/#jquery_meeting:gitter.im).
 
 Meeting minutes can be found at [meetings.jquery.org](https://meetings.jquery.org/category/core/).
